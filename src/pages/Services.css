@@ -1,0 +1,152 @@
+.services-hero {
+  background: var(--clr-surface);
+  border-bottom: 1px solid var(--clr-border);
+  padding: 8rem 0 4rem;
+}
+
+.services-hero__heading {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  margin-bottom: 1rem;
+}
+
+.services-hero__sub {
+  color: var(--clr-muted);
+  max-width: 560px;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+/* Filter */
+.services-filter {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.services-filter__btn {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--clr-muted);
+  border: 1px solid var(--clr-border);
+  padding: 0.5rem 1.25rem;
+  border-radius: 100px;
+  transition: all var(--transition);
+  cursor: pointer;
+  background: transparent;
+}
+
+.services-filter__btn:hover,
+.services-filter__btn.active {
+  color: var(--clr-text);
+  border-color: var(--clr-orange);
+  background: var(--clr-orange-dim);
+}
+
+/* Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+/* Note */
+.services-note {
+  margin-top: 3rem;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-left: 3px solid var(--clr-orange);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  color: var(--clr-muted);
+  font-size: 0.9rem;
+}
+
+.services-note strong { color: var(--clr-text); }
+
+/* ========== VAN / PREMIUM SECTION ========== */
+.van-section {
+  background: var(--clr-surface);
+  border-top: 1px solid var(--clr-border);
+  padding: 2.5rem 0;
+}
+
+.van-banner {
+  border: 1px solid var(--clr-orange);
+  border-radius: var(--radius-lg);
+  padding: 2rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.van-banner__left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.van-banner__badge {
+  display: inline-block;
+  background: var(--clr-orange);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 2px;
+  width: fit-content;
+}
+
+.van-banner__heading {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  margin: 0;
+}
+
+.van-banner__sub {
+  color: var(--clr-muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
+  max-width: 480px;
+  margin: 0;
+}
+
+.van-banner__price {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--clr-muted);
+  letter-spacing: 0.05em;
+}
+
+.van-banner__price span {
+  color: var(--clr-orange);
+  font-weight: 700;
+}
+
+.van-icon {
+  width: 280px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+@media (max-width: 700px) {
+  .van-banner { flex-direction: column; align-items: flex-start; }
+  .van-icon { display: none; }
+}
